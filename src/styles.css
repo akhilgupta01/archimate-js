@@ -1,0 +1,51 @@
+.am-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #f7f8fb;
+  user-select: none;
+}
+
+.am-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: default;
+}
+
+.am-element {
+  cursor: grab;
+}
+
+.am-element.is-dragging {
+  cursor: grabbing;
+  filter: drop-shadow(0 6px 10px rgba(30, 40, 70, 0.18));
+}
+
+.am-label {
+  font: 600 12px/1.2 "Segoe UI", system-ui, sans-serif;
+  fill: #1f2430;
+  pointer-events: none;
+}
+
+.am-type {
+  font: 500 8px/1 "Segoe UI", system-ui, sans-serif;
+  fill: #5a6578;
+  pointer-events: none;
+}
+
+.am-rel-text {
+  font: 500 10px/1 "Segoe UI", system-ui, sans-serif;
+  fill: #333;
+  pointer-events: none;
+}
+
+.am-rel-label-bg {
+  fill: #f7f8fb;
+  stroke: none;
+}
+
+.am-rel path {
+  fill: none;
+}

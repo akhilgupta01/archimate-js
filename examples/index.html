@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>archimate-js</title>
+    <link rel="stylesheet" href="../src/styles.css" />
+    <link rel="stylesheet" href="./demo.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div>
+        <strong>archimate-js</strong>
+        <span class="muted">Drag elements — connectors re-route automatically</span>
+      </div>
+      <div class="actions">
+        <button id="save" type="button">Save view</button>
+        <button id="load" type="button">Load JSON</button>
+        <button id="reset" type="button">Reset sample</button>
+        <input id="file" type="file" accept="application/json,.json" hidden />
+      </div>
+    </header>
+    <div class="layout">
+      <aside id="palette"></aside>
+      <main>
+        <div id="canvas"></div>
+        <p id="status"></p>
+      </main>
+    </div>
+    <script type="module" src="./demo.js"></script>
+  </body>
+</html>
